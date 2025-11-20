@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except go.mod and go.sum
+!go.mod
+!go.sum
+
+# Except go files and .txt files
+!*.go
+!**/*.go
+!**/*.txt
